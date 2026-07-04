@@ -1,0 +1,57 @@
+# 🔄 Outlook / Teams Event Automator → GitHub
+
+**Automated Microsoft 365 Calendar → GitHub Issues Integration**
+
+This project automatically turns new or updated Outlook/Teams meetings into GitHub issues with full context, attendee mapping from Microsoft Entra ID, and direct Teams meeting links.
+
+---
+
+## 🎯 Objective
+
+When a meeting is scheduled in Outlook or Teams:
+- Create a rich GitHub Issue automatically
+- Include meeting title, date/time, organizer, and agenda
+- Map Entra ID users (chrisg, emanny, John Young, etc.) to GitHub handles
+- Attach the Teams meeting link
+- Apply relevant labels and assignees
+
+---
+
+## 🛠️ Technologies Used
+
+- Microsoft Entra ID (Default Directory)
+- Microsoft Graph PowerShell SDK
+- GitHub REST API
+- PowerShell 7+
+- Outlook / Teams Calendar
+
+---
+
+## ✅ Skills Demonstrated
+
+- App registration & Microsoft Graph API authentication
+- Calendar event querying and processing
+- Secure credential handling
+- Cross-platform user identity mapping (Entra ID ↔ GitHub)
+- Automation scripting and logging
+- Real-world IAM + Productivity tool integration
+
+---
+
+## 📸 Project Setup (Based on My Entra ID)
+
+1. **Entra ID App Registration**
+   - Go to Microsoft Entra admin center → App registrations
+   - New registration → `Outlook-Teams-GitHub-Automator`
+   - Add permissions: `Calendars.Read`, `User.Read.All`
+   - Grant admin consent
+   - Create a Client Secret
+
+2. **GitHub Personal Access Token**
+   - Create PAT with `repo` scope
+
+3. **Configure User Mapping** (see `config/user-mapping.json`)
+
+---
+
+## 📁 Repository Structure
